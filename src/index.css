@@ -6,7 +6,7 @@
 
 :root {
   font-family: 'Outfit', sans-serif;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 * {
@@ -16,8 +16,8 @@
 }
 
 body {
-  background-color: #FFFAD3;
-  color: #4A2E2B;
+  background-color: #222831;
+  color: #DFD0B8;
   min-height: 100vh;
   overflow-x: hidden;
 }
@@ -29,14 +29,14 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #FFFAD3;
+  background: #222831;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #FFB1B1;
+  background: #948979;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #FFCCB8;
+  background: #DFD0B8;
 }

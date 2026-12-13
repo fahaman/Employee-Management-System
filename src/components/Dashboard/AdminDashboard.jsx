@@ -8,18 +8,18 @@ const AdminDashboard = (props) => {
     const [activeSection, setActiveSection] = useState('create')
 
     return (
-        <div className='min-h-screen w-full p-4 sm:p-8 lg:p-10 bg-[#FFFAD3] text-[#4A2E2B]'>
+        <div className='min-h-screen w-full p-4 sm:p-8 lg:p-10 bg-[#222831] text-[#DFD0B8]'>
             <div className='max-w-7xl mx-auto'>
                 <Header changeUser={props.changeUser} />
 
                 {/* Admin Navigation Tabs */}
-                <div className='flex flex-wrap items-center gap-2 mb-6 bg-white/80 p-2 rounded-2xl border border-[#FFCCB8] backdrop-blur-md shadow-sm'>
+                <div className='flex flex-wrap items-center gap-2 mb-6 bg-[#393E46]/90 p-2 rounded-2xl border border-[#948979]/30 backdrop-blur-md shadow-sm'>
                     <button
                         onClick={() => setActiveSection('create')}
                         className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 cursor-pointer ${
                             activeSection === 'create'
-                                ? 'bg-[#FFB1B1] text-[#4A2E2B] shadow-md border border-[#FFCCB8]'
-                                : 'text-[#8C5A55] hover:text-[#4A2E2B] hover:bg-[#FFDBB0]/40'
+                                ? 'bg-[#DFD0B8] text-[#222831] shadow-md border border-[#948979]/40'
+                                : 'text-[#DFD0B8]/75 hover:text-[#DFD0B8] hover:bg-[#222831]/50'
                         }`}
                     >
                         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -32,8 +32,8 @@ const AdminDashboard = (props) => {
                         onClick={() => setActiveSection('register')}
                         className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 cursor-pointer ${
                             activeSection === 'register'
-                                ? 'bg-[#FFDBB0] text-[#4A2E2B] shadow-md border border-[#FFCCB8]'
-                                : 'text-[#8C5A55] hover:text-[#4A2E2B] hover:bg-[#FFDBB0]/40'
+                                ? 'bg-[#948979] text-[#222831] shadow-md border border-[#DFD0B8]/30'
+                                : 'text-[#DFD0B8]/75 hover:text-[#DFD0B8] hover:bg-[#222831]/50'
                         }`}
                     >
                         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -7,12 +7,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        creamBg: '#FFFAD3',
-        peachLight: '#FFDBB0',
-        peachMedium: '#FFCCB8',
-        coralPink: '#FFB1B1',
-        textDark: '#4A2E2B',
-        textMuted: '#8C5A55',
+        bgPrimary: '#222831',
+        bgSurface: '#393E46',
+        accentMuted: '#948979',
+        accentLight: '#DFD0B8',
       }
     },
   },

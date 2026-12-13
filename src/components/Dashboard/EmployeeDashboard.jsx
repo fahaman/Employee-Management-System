@@ -56,7 +56,7 @@ const EmployeeDashboard = (props) => {
   }
 
   return (
-    <div className='min-h-screen w-full p-4 sm:p-8 lg:p-10 bg-[#FFFAD3] text-[#4A2E2B]'>
+    <div className='min-h-screen w-full p-4 sm:p-8 lg:p-10 bg-[#222831] text-[#DFD0B8]'>
       <div className='max-w-7xl mx-auto'>
         <Header changeUser={props.changeUser} data={currentEmployee} />
         <TaskListNumbers data={currentEmployee} />
